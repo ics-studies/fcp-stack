@@ -34,8 +34,8 @@ instead of converting uncertainty into a premature conclusion.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install "https://github.com/ics-studies/cre-os/releases/download/v1.0.1/ics_cre_os-1.0.1-py3-none-any.whl"
-.\.venv\Scripts\python.exe -m pip install --no-deps "https://github.com/ics-studies/fcp-stack/releases/download/v0.1.1/ics_fcp_stack-0.1.1-py3-none-any.whl"
+.\.venv\Scripts\python.exe -m pip install "https://github.com/ics-studies/cre-os/releases/download/v1.1.0/ics_cre_os-1.1.0-py3-none-any.whl"
+.\.venv\Scripts\python.exe -m pip install --no-deps "https://github.com/ics-studies/fcp-stack/releases/download/v0.2.0/ics_fcp_stack-0.2.0-py3-none-any.whl"
 fcp-stack status
 ```
 
